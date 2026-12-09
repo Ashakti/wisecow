@@ -25,4 +25,16 @@ jobs:
         with:
           context: .
           push: true
-          tags: ashaktiagni15/wisecow:latest
+          tags: |
+            ashaktiagni15/wisecow:latest
+            ashaktiagni15/wisecow:${{ github.sha }}
+
+  deploy-to-kubernetes:
+    needs: build-and-push
+    runs-on: self-hosted
+
+    steps:
+      - name: Deploy to Kubernetes
+        run: |
+          kubectl set image deployment/wisecow-deployment wisecow=ashaktiagni15/wisecow:${{ github.sha }}
+          kubectl rollout status deployment/wisecow-deployment
