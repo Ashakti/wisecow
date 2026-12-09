@@ -301,3 +301,28 @@ The DevOps implementation, Docker configuration, Kubernetes manifests, CI/CD wor
 **Project:** Wisecow End-to-End DevOps Implementation  
 **Repository:** https://github.com/Ashakti/wisecow  
 **Focus:** Docker | Kubernetes | CI/CD | TLS | Bash | Python
+
+## Project Screenshots
+
+The following screenshots demonstrate the actual implementation and testing of the project components.
+
+### 1. Kubernetes Deployment
+![Kubernetes Deployment](screenshots/kubernetes-deployment.png)
+
+### 2. GitHub Actions CI/CD Pipeline
+![GitHub Actions CI/CD](screenshots/github-actions-success.png)
+
+### 3. Docker Hub Image
+![Docker Hub Image](screenshots/dockerhub-image.png)
+
+### 4. Running Wisecow Application
+![Running Application](screenshots/application-running.png)
+
+### 5. HTTPS and TLS Configuration
+![HTTPS TLS](screenshots/https-tls.png)
+
+### 6. Python Application Health Checker
+![Python Health Checker](screenshots/app-health-checker.png)
+
+### 7. Bash System Health Monitoring
+![System Health Monitoring](screenshots/health-monitoring.png)
